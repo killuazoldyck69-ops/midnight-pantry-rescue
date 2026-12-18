@@ -14,12 +14,12 @@ INGREDIENTS (exact ratios)
 METHOD
 1. Boil noodles in 750 ml water, 1 min shy of pack time. Save 3 tbsp water, drain.
 2. Mix soy, vinegar, sugar in your eating bowl.
-3. Oil in empty pot, medium, till shimmering. Fry garlic + chili 30-45 sec to pale gold, never brown.
+3. Oil in empty pot, medium, till shimmering. Fry garlic + chili 30-45 sec to pale gold, never brown (bitter).
 4. Add noodles, sauce, noodle water. Toss high 60-90 sec till sauce clings, strands shine.
-5. Taste: vinegar = brightness, sugar = soften, chili = wake up. Top egg/peanuts.
+5. Taste/fix: flat? +vinegar. Harsh? pinch sugar. Sleepy? more chili. Top egg/peanuts.
 
 PRO TIP
-Bloom garlic-chili in oil, finish noodles IN sauce with starchy water. That emulsion makes it restaurant-glossy, not boiled-and-splashed."""
+Bloom garlic-chili in oil, finish noodles IN sauce with starchy water. That emulsion makes it glossy and clinging, not boiled-and-splashed. One pot, no shop trip."""
 
 def main():
     assert 600 <= len(CARD) <= 950, len(CARD)
